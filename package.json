@@ -1,0 +1,43 @@
+{
+  "name": "typelambda",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Compile concise jq/JS-inspired string expressions into type-inferred, CSP-safe TypeScript lambda functions",
+  "keywords": [
+    "agent-skills",
+    "csp",
+    "expression",
+    "jq",
+    "lambda",
+    "safe",
+    "type-level",
+    "typescript"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lebedev-nikita/lambda-lib.git"
+  },
+  "files": [
+    "dist",
+    "skills"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "import": "./dist/index.mjs"
+    },
+    "./skills/*": "./skills/*"
+  },
+  "scripts": {
+    "prepare": "skills sync -a claude-code -y",
+    "prepublishOnly": "vp pack"
+  },
+  "devDependencies": {
+    "fallow": "^3.59.1",
+    "skills": "^1.11.0",
+    "typescript": "^7.1.2",
+    "vite-plus": "^1.11.1"
+  }
+}

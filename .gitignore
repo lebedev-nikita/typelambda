@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+*.tsbuildinfo
+.fallow/
+
+# skills:start
+/.agents/skills/fallow
+/.agents/skills/fallow-setup
+/.claude/skills/fallow
+/.claude/skills/fallow-setup
+# skills:end
