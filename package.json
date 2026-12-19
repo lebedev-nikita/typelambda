@@ -1,6 +1,6 @@
 {
   "name": "typelambda",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": false,
   "description": "Compile concise jq/JS-inspired string expressions into type-inferred, CSP-safe TypeScript lambda functions",
   "keywords": [
@@ -13,10 +13,14 @@
     "type-level",
     "typescript"
   ],
+  "homepage": "https://github.com/lebedev-nikita/typelambda#readme",
+  "bugs": {
+    "url": "https://github.com/lebedev-nikita/typelambda/issues"
+  },
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/lebedev-nikita/lambda-lib.git"
+    "url": "git+https://github.com/lebedev-nikita/typelambda.git"
   },
   "files": [
     "dist",
